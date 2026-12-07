@@ -13,7 +13,7 @@ I build things people actually use. My biggest project, **StudyCurrent**, is a l
 
 ## 🔨 Featured projects
 
-### [StudyCurrent](https://github.com/OmarLoayK/StudyCurrent) · [Live site ↗](https://www.studycurrent.app)
+### [StudyCurrent](https://www.studycurrent.app) · [Live site ↗](https://www.studycurrent.app)
 A study and accountability platform. Students plan tasks and submit proof when they finish them, and paid plans unlock AI study tools: a planner, quizzes, flashcards and explanations.
 `React 19` `Vite` `Tailwind` `Firebase Auth / Firestore / Storage` `Vercel serverless` `Stripe` `OpenAI`
 - Stripe subscriptions with Checkout, Customer Portal and webhooks

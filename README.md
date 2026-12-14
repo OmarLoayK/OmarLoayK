@@ -1,6 +1,6 @@
 # Hi, I'm Omar 👋
 
-**Computer Science student · Full-stack & AI developer · Seeking Summer 2027 Software Engineering internships**
+**Computer Science student · Full-stack & AI developer · Seeking Summer 2028 Software Engineering internships**
 
 I build things people actually use. My biggest project, **StudyCurrent**, is a live study platform where users have created 50,000+ tasks. I'm also working with AWS serverless and LLM-powered tools. I'm transferring to a four-year university for CS in Fall 2027.
 
